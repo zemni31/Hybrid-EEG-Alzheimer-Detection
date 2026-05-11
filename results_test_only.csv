@@ -1,0 +1,6 @@
+subject_id,true_label,predicted_label
+sub-076,FTD,AD
+sub-069,FTD,AD
+sub-019,AD,AD
+sub-057,CN,FTD
+sub-009,AD,AD
